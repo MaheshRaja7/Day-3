@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Mahesh Raja - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <div class="logo">Mahesh Raja</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home" class="hero">
+        <img src="profile.jpg" alt="Profile Picture" class="profile-pic">
+        <h1>Hi, I'm <span>Mahesh Raja</span></h1>
+        <p>Aspiring Full Stack Developer | Tech Enthusiast</p>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate B.Tech IT student with skills in Python, Java, HTML, CSS, JavaScript, PHP, Data Structures, and Data Science. 
+            I love building modern, user-friendly applications that solve real-world problems.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+        <h2>My Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_wl2XZnNL5oTS_TSbsCiP_31dYtApXMMrXg&s" alt="HTML">
+                <h3>HTML</h3>
+            </div>
+            <div class="skill-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeB0Kf8bAgxekAzMETw0PwdbibAGCa2FrfDQ&s" alt="CSS">
+                <h3>CSS</h3>
+            </div>
+            <div class="skill-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn_WYWXLFSfXTbFy86lSzVD5CaIz1AETrg7kWV-eiQNRU-qJzquhGhlUvkhAqhOAGRMqQ&usqp=CAU" alt="JavaScript">
+                <h3>JavaScript</h3>
+            </div>
+            <div class="skill-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBgY4Wfy9hXIn-GOD3xvwiisF8GM97MiktoA&s" alt="Python">
+                <h3>Python</h3>
+            </div>
+            <div class="skill-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUEY4khDDf-5bMG2_c3QrnJLvd-nGsPmz6tw&s" alt="php">
+                <h3>Php</h3>
+            </div>
+            <div class="skill-card">
+                <img src="https://i.pinimg.com/736x/da/7c/5a/da7c5ad591eb2edadc91aeb188f38b2b.jpg" alt="data science">
+                <h3>Data Science</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Agri Guidance & Marketplace</h3>
+                <p>Multilingual website with weather API, crop suggestions, and online marketplace for farmers and customers.</p>
+            </div>
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>Responsive portfolio website with sections for skills, projects, and contact form.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <h2>Send me a Message</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="formStatus"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Mahesh Raja. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
